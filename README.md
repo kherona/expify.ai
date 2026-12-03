@@ -78,6 +78,11 @@ We welcome feedback, suggestions, and contributions to help us grow and improve.
 
 ---
 
+## **Tool listing submissions**
+Individual tools for the [Expify.ai](https://www.expify.ai) directory can be proposed in the [`listings/`](listings/) folder. Open a pull request to add or update a listing file.
+
+---
+
 ## **Contact Us**
 Have questions or suggestions? Get in touch:  
 📧 Email: [successexpify.ai](mailto:success@expify.ai)  
